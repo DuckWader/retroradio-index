@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "playlists": [
+    {
+      "id": "mega-drive-best",
+      "title": "Лучшее с Mega Drive",
+      "description": "Пример подборки. Замените ID на свои из Results/Genesis-over-30s.csv.",
+      "tracks": [
+        12345,
+        23456,
+        34567
+      ]
+    }
+  ]
+}
